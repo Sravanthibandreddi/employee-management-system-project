@@ -27,7 +27,7 @@ A full-stack web application to manage employee records with secure user login.
    cd backend
    mvnw spring-boot:run
 3. Create a login user:
-   POST http://localhost:8080/register
+   POST http://localhost:8081/register
    {"username": "your_username", "password": "your_password"}
 
 ### Frontend
